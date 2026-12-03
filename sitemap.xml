@@ -1,41 +1,24 @@
-
 <?xml version="1.0" encoding="UTF-8"?>
-
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-    <!-- Homepage -->
     <url>
         <loc>https://janetmaluki.com/</loc>
     </url>
-
-    <!-- About -->
     <url>
         <loc>https://janetmaluki.com/about.html</loc>
     </url>
-
-    <!-- Research and Publications -->
     <url>
         <loc>https://janetmaluki.com/research.html</loc>
     </url>
-
-    <!-- AI Governance and Policy -->
     <url>
         <loc>https://janetmaluki.com/governance.html</loc>
     </url>
-
-    <!-- Digital Trust and Consulting -->
     <url>
         <loc>https://janetmaluki.com/digital-trust.html</loc>
     </url>
-
-    <!-- Speaking and Engagements -->
     <url>
         <loc>https://janetmaluki.com/speaking.html</loc>
     </url>
-
-    <!-- Contact -->
     <url>
         <loc>https://janetmaluki.com/contact.html</loc>
     </url>
-
 </urlset>
