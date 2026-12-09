@@ -1197,3 +1197,87 @@ body {
     font-size: 17px;
   }
 }
+
+
+.contact-sidebar .collaboration-card > h2,
+.contact-sidebar .collaboration-card > p,
+.contact-sidebar .collaboration-card .bullet-list li {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 12pt;
+  text-align: justify;
+}
+
+
+.contact-sidebar .collaboration-card > h2 {
+  font-weight: 700;
+}
+
+.contact-sidebar .collaboration-card > p,
+.contact-sidebar .collaboration-card .bullet-list li {
+  font-weight: 400;
+}
+
+
+.contact-sidebar .collaboration-card .bullet-list {
+  margin-inline-start: 1rem;
+}
+
+
+.contact-hero .page-hero-inner > h1,
+.contact-hero .page-hero-inner > p {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 12pt;
+  text-align: justify;
+}
+
+.contact-hero .page-hero-inner > h1 {
+  font-weight: 700;
+}
+
+.contact-hero .page-hero-inner > p {
+  font-weight: 400;
+}
+
+.contact-hero .page-hero-inner > .eyebrow {
+  font-size: 12pt !important;
+}
+
+.contact-hero .page-hero-inner > p:last-child {
+  margin-inline-start: 1rem;
+}
+
+
+.home-about > .section-title,
+.home-about .about-copy > p {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 12pt;
+  text-align: justify;
+}
+
+.home-about > .section-title {
+  font-weight: 700;
+}
+
+.home-about .about-copy > p {
+  font-weight: 400;
+}
+
+
+.home-hero .hero-copy > h1,
+.home-hero .hero-copy > .hero-subtitle,
+.home-hero .hero-copy > .hero-intro {
+  font-family: "Times New Roman", Times, serif;
+}
+
+
+.about-page,
+.about-page :is(h1, h2, h3, h4, h5, h6, button),
+.about-page :is(.nav, .brand-copy strong, .nav a.active, .btn, .card-kicker),
+.about-page :is(.quote-card p, .credential-list strong, .profile-links a, .footer-name) {
+  font-family: "Times New Roman", Times, serif;
+}
+
+
+.about-page * {
+  font-weight: normal !important;
+}
