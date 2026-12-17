@@ -1,0 +1,53 @@
+/* Hero sections for Dr. Janet M. Maluki. Everything is scoped to .jm-* so it won't touch style.css */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Source+Serif+4:opsz,wght@8..60,700&display=swap');
+.jm-wrap{container-type:inline-size;width:100%}
+.jm-hero,.jm-hero *{box-sizing:border-box}
+.jm-hero{position:relative;display:flex;align-items:center;min-height:34cqw;background-color:#04093a;background-size:cover;background-position:right center;color:#fff;font-family:'DM Sans',system-ui,sans-serif}
+.jm-hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#04093a 0%,#04093a 32%,rgba(4,9,58,.96) 43%,rgba(4,9,58,.72) 55%,rgba(4,9,58,.28) 68%,rgba(4,9,58,.06) 82%,transparent 94%),linear-gradient(0deg,rgba(5,10,65,.18) 0%,transparent 46%,rgba(8,16,82,.08) 100%)}
+.jm-about{background-image:url('../images/hero/about.png');background-size:54% 100%;background-position:right center;background-repeat:no-repeat}
+.jm-research{background-image:url('../images/hero/research.jpg')}
+.jm-governance{background-image:url('../images/hero/governance.jpg')}
+.jm-trust{background-image:url('../images/hero/trust.jpg')}
+.jm-speaking{background-image:url('../images/hero/speaking.jpg')}
+.jm-contact{background-image:url('../images/hero/contact.jpg')}
+.jm-copy{position:relative;padding:2.6cqw 3.3cqw}
+.jm-label{color:#f5bd3c;font-weight:700;font-size:1.6cqw;display:flex;align-items:center;gap:1cqw;margin-bottom:1cqw}
+.jm-label.jm-rule::after{content:"";width:7.5cqw;height:.2cqw;background:#f0b429}
+.jm-hero .jm-title{margin:0;color:#fff;font-family:'Source Serif 4',Georgia,serif;font-weight:700;font-size:4.7cqw;line-height:1.08;letter-spacing:-.01em}
+.jm-hero.jm-about .jm-title{font-size:3.85cqw}
+.jm-hero .jm-title em{font-style:normal;color:#f5bd3c}
+.jm-hero .jm-sub{margin:.75cqw 0 0;color:#fff;font-family:inherit;font-size:1.85cqw;font-weight:500;line-height:1.4}
+.jm-hero .jm-text{margin:1.1cqw 0 0;color:#fff;font-size:1.75cqw;line-height:1.42;font-weight:500}
+.jm-hero .jm-text.jm-small{font-size:1.5cqw}
+.jm-btns{display:flex;gap:1.8cqw;margin-top:1.8cqw}
+.jm-hero .jm-btn{display:inline-flex;align-items:center;justify-content:center;gap:.8cqw;height:3.8cqw;min-width:14cqw;padding:0 1.8cqw;border-radius:99px;font-size:1.35cqw;font-weight:600;text-decoration:none;transition:transform .2s,box-shadow .2s,background .2s}
+.jm-hero .jm-gold{background:linear-gradient(90deg,#fbc13a,#f7cf70);color:#10104a}
+.jm-hero .jm-gold:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(245,189,60,.4)}
+.jm-hero .jm-line{border:1.5px solid rgba(255,255,255,.75);color:#fff}
+.jm-hero .jm-line:hover{background:rgba(255,255,255,.12);transform:translateY(-2px)}
+.jm-home .jm-copy{padding-top:2.1cqw}
+.jm-home .jm-title{font-size:4.35cqw}
+.jm-home .jm-sub{margin-top:.7cqw;font-family:Georgia,"Times New Roman",serif;font-size:1.6cqw;line-height:1.25}
+.jm-home-rule{width:7.5cqw;height:.3cqw;margin:1.2cqw 0 1.1cqw;background:#f0b429}
+.jm-pills{display:flex;gap:1.1cqw;margin-top:1.5cqw}
+.jm-pill{display:inline-flex;align-items:center;justify-content:center;gap:.65cqw;min-width:13cqw;height:4.1cqw;padding:0 1.5cqw;border:1px solid rgba(255,255,255,.42);border-radius:99px;color:#fff;text-decoration:none;font-size:1.25cqw;font-weight:500;background:rgba(3,8,55,.12)}
+.jm-pill svg{width:1.9cqw;height:1.9cqw;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:760px){
+ .jm-hero{min-height:450px;align-items:flex-end;background-position:82% center}
+ .jm-hero::before{background:linear-gradient(0deg,rgba(3,8,55,.96) 0%,rgba(3,8,55,.82) 48%,transparent 75%)}
+ .jm-copy{padding:28px 20px;width:100%}
+ .jm-label{font-size:12px;gap:10px;margin-bottom:10px}
+ .jm-label.jm-rule::after{width:56px;height:2px}
+ .jm-hero .jm-title,.jm-hero.jm-about .jm-title{font-size:32px}
+ .jm-hero .jm-sub{font-size:15px;margin-top:9px}
+ .jm-hero .jm-text,.jm-hero .jm-text.jm-small{font-size:14px;margin-top:10px}
+ .jm-hero br{display:none}
+ .jm-btns{flex-direction:column;gap:9px;margin-top:18px}
+ .jm-hero .jm-btn{height:44px;font-size:14px;gap:8px}
+ .jm-home .jm-title{font-size:32px}
+ .jm-home .jm-sub{font-size:15px}
+ .jm-home-rule{margin:10px 0;width:70px;height:3px}
+ .jm-pills{flex-wrap:wrap;gap:8px;margin-top:14px}
+ .jm-pill{min-width:0;height:42px;padding:0 13px;font-size:13px}
+ .jm-pill svg{width:18px;height:18px}
+}

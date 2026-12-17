@@ -8,4 +8,4 @@ Disallow: /admin/
 Disallow: /private/
 Disallow: /config/
 
-Sitemap: https://janetmaluki.com/sitemap.xml
+Sitemap: https://www.janetmaluki.com/sitemap.xml
